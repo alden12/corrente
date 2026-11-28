@@ -87,6 +87,17 @@
      a network asset, so the UI has to be legible in the fallback before it lands. */
   --font-sans: "Google Sans Flex Variable", system-ui, "Segoe UI", Roboto, sans-serif;
   --font-mono: "Google Sans Code Variable", ui-monospace, "SF Mono", "JetBrains Mono", Menlo, Consolas, monospace;
+  /* Geologica for the Corrente wordmark and nothing else (SIL OFL, loaded in main.tsx). */
+  --font-logotype: "Geologica Variable", var(--font-sans);
+}
+
+/* The Corrente wordmark: Geologica at weight 650, sharpness at full (the axis that turns its
+   round joins into points), tracked in slightly. One place, so every wordmark matches. */
+@utility logotype {
+  font-family: var(--font-logotype);
+  font-weight: 650;
+  font-variation-settings: "SHRP" 100;
+  letter-spacing: -0.02em;
 }
 
 /* Deliberately not a `--color-*` token: `--color-shadow` would have Tailwind generate
