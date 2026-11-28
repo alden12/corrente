@@ -7,6 +7,9 @@ import { createRoot } from "react-dom/client";
 // subset is actually fetched.
 import "@fontsource-variable/google-sans-flex/wght.css";
 import "@fontsource-variable/google-sans-code/wght.css";
+// Geologica for the Corrente wordmark only. The weight + sharpness build, since the wordmark sets
+// sharpness to full and nothing else reads the other axes.
+import "@fontsource-variable/geologica/shrp.css";
 import "./index.css";
 import { registerServiceWorker } from "./pwa/serviceWorkerUpdate";
 import { applyStoredTheme } from "./ui/theme";
