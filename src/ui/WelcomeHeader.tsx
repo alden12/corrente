@@ -14,7 +14,8 @@ const PLUGIN_TITLE = "Corrente's devices in your DAW, as a VST3 plugin";
 export function WelcomeHeader({ pluginLink = true }: { pluginLink?: boolean }) {
   return (
     <div className="flex flex-col gap-1">
-      <p className="text-2xl font-semibold tracking-tight text-strong">Welcome to Corrente</p>
+      {/* The lockup above shows the name, so the greeting is for screen readers only. */}
+      <p className="sr-only">Welcome to Corrente</p>
       <p className="text-[13px] text-muted leading-snug">An open source music studio and instrument builder</p>
       {/* Inline, so the line follows whatever alignment the card it sits in has; one gap between all three. */}
       <p className="mt-1 leading-none">
