@@ -4,7 +4,7 @@
  * rather than an easy-to-miss button. Shown until the engine has started.
  */
 import type { ReactNode } from "react";
-import { BrandMark } from "./BrandMark";
+import { BrandLockup } from "./BrandLockup";
 import { WelcomeHeader } from "./WelcomeHeader";
 
 /**
@@ -21,7 +21,7 @@ export function StartDialog({ onStart, error, intro }: { onStart: () => void; er
     >
       {/* Scrolls inside itself on a short screen (a phone on its side), so Start stays reachable. */}
       <div className="bg-panel border border-line rounded-2xl p-8 max-w-sm mx-4 max-h-[calc(100dvh-2rem)] overflow-y-auto text-center flex flex-col items-center gap-4 shadow-2xl">
-        <BrandMark size={72} />
+        <BrandLockup />
         {/* What Corrente is, since this is the first thing anyone sees, then what a standalone run
          adds. The heading after them stays the *task*, because that is what the dialog is asking for
          and what labels it. */}

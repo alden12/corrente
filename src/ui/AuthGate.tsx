@@ -9,7 +9,7 @@
  * that store, so nothing else needs to know about the session.
  */
 import { useEffect, useSyncExternalStore, type ReactNode } from "react";
-import { BrandMark } from "./BrandMark";
+import { BrandLockup } from "./BrandLockup";
 import { PLUGIN_LABEL, WelcomeHeader } from "./WelcomeHeader";
 import { continueSignedOut, hosting, PLUGIN_URL } from "../hosting";
 import { linkClass } from "./hosting/OnThisDevice";
@@ -55,7 +55,7 @@ export function GateCard({ children }: { children: ReactNode }) {
       aria-labelledby="auth-title"
     >
       <div className="bg-panel border border-line rounded-2xl p-8 max-w-sm mx-4 max-h-[calc(100dvh-2rem)] overflow-y-auto text-center flex flex-col items-center gap-4 shadow-2xl">
-        <BrandMark size={72} />
+        <BrandLockup />
         {children}
       </div>
     </div>
